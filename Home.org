@@ -1,0 +1,32 @@
+* Sprendžiamo uždavinio aprašymas
+** Sistemos paskirtis
+Projekto tikslas – pateikti patogią platformą „BookBase“, skirtą vertinti ir atsliliepti apie naudotojų perskaitytas knygas.
+
+Sistemos veikimo principas – platformą sudaro dvi dalys: internetinė aplikacija, prieinama neregistruotiems ir registruotiems naudotojams bei administratoriams, ir sistemos naudojama aplikacijų programavimo sąsaja (angl. API).
+
+Vartotojas, naudodamas šia knygų atsiliepimų platformą, gali matyti sistemoje esančias knygas, suskirstytas pagal žanrą, favoritus, išleidimo metus ar autorių. Kiekviena knyga turi savo individualų puslapį, kuriame vartotojas gali pridėti atsiliepimą ir įvertinti knygą. Galima matyti knygos įvertį, kitų naudotojų atsiliepimus. Neprisijungęs naudotojas gali tik peržiūrėti knygų atsiliepimus, o prisijungęs – pridėti įvertinimą, pakeisti įvertinimą, pridėti atsiliepimą, jį ištrinti, pridėti knygą į mėgstamiausių knygų sąrašą. Administratorius prideda knygas sistemoje, jas klasifikuoja, tvarko naudotojų atsiliepimus.
+** Funkciniai reikalavimai
+Neprisijungęs sistemos naudotojas galės:
+1.	Peržiūrėti platformos pagrindinį puslapį;
+2.	Peržiūrėti individualių knygų puslapius;
+3.	Registruotis/prisijungti prie paskyros.
+Prisijungęs sistemos naudotojas galės:
+1.	Pridėti atsiliepimą knygai;
+2.	Pridėti įvertinimą knygai;
+3.	Pridėti knygą prie mėgstamiausių knygų sąrašo;
+4.	Keisti knygos įvertinimą;
+5.	Ištrinti knygos atsiliepimą.
+Administratorius galės:
+1.	Pridėti naują knygą prie sistemos;
+2.	Pakeisti knygos duomenis;
+3.	Pakeisti knygos klasifikaciją;
+4.	Ištrinti naudotojų paliktus atsiliepimus;
+5.	Pašalinti iš sistemos naudotojus.
+** Sistemos architektūra
+Sistemos sudedamosios dalys:
+
+•	Kliento pusė (ang. Front-End) – naudojant React.js;
+
+•	Serverio pusė (angl. Back-End) – naudojant Node.js. Duomenų bazė – MySQL.
+
+Sistemos talpinimui yra naudojamas Azure serveris. Sistemos dalys yra diegiamos tame pačiame serveryje. Internetinė aplikacija yra pasiekiama per HTTPS protokolą. Sistemos veikimui palaikyti naudojamas BookBase API, kuris pasiekiamas per aplikacijų programavimo sąsają. Sistemos API vykdo duomenų mainus su duomenų baze - tam naudojama ORM sąsaja.
